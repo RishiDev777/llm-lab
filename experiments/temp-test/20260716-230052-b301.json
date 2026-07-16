@@ -1,0 +1,27 @@
+{
+  "run_id": "20260716-230052-b301",
+  "experiment": "temp-test",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "system_prompt": "",
+  "user_prompt": "Name the 5 largest moons of Uranus",
+  "params": {
+    "max_tokens": 2048,
+    "temperature": 0.5
+  },
+  "variable": {
+    "name": "temperature",
+    "value": 0.5
+  },
+  "repeat": 1,
+  "response": "The 5 largest moons of Uranus, in order from largest to smallest, are:\n\n1.  **Titania**\n2.  **Oberon**\n3.  **Umbriel**\n4.  **Ariel**\n5.  **Miranda**",
+  "reasoning": "**My Thought Process for Identifying the Largest Uranian Moons**\n\nOkay, so the user wants the five largest moons of Uranus. Straightforward enough, let's break this down. First, I need to zero in on the core request – it's the *five largest* moons, specifically those orbiting Uranus. No need to get distracted by other celestial bodies.\n\nMy immediate reaction? I think of the \"big ones,\" the classic names that are usually mentioned together: Miranda, Ariel, Umbriel, Titania, and Oberon. Those should be the key players here.\n\nNow, let's make sure we're actually listing them in the order the user needs and that they are indeed the *largest*. I recall Titania being the biggest, followed by Oberon. Ariel and Umbriel are next, and while I know they are close in size, I believe Ariel is slightly larger. Miranda is the smallest of this group. So the initial order is likely: Titania, Oberon, Ariel, Umbriel, and Miranda.\n\nJust to be absolutely certain, especially since the prompt specifically mentions \"largest,\" I'm going to quickly double-check the diameters. It's easy to get Ariel and Umbriel mixed up because they're so close in size. Let's see... Titania: ~1578 km. Oberon: ~1523 km. Umbriel: ~1169 km. Ariel: ~1158 km. Miranda: ~472 km.\n\nAha! It seems my initial recall was *slightly* off. While I remembered the relative sizes correctly, I did have the order of Ariel and Umbriel mixed up. It's a common point of confusion, so I'm glad I took the time to verify. Umbriel is, in fact, just a bit larger than Ariel. So, the correct list, in order from largest to smallest is:\n\n1.  Titania\n2.  Oberon\n3.  Umbriel\n4.  Ariel\n5.  Miranda\n\nThat's the correct list, and I can now construct the answer!\n",
+  "usage": {
+    "input_tokens": 9,
+    "output_tokens": 56,
+    "thinking_tokens": 548
+  },
+  "latency_ms": 6936,
+  "timestamp": "2026-07-16T17:30:52.945221+00:00",
+  "notes": ""
+}

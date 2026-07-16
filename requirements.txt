@@ -1,0 +1,5 @@
+google-genai
+rich
+
+# dev-only
+pytest

@@ -1,0 +1,27 @@
+{
+  "run_id": "20260716-230043-91e8",
+  "experiment": "temp-test",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "system_prompt": "",
+  "user_prompt": "Name the 5 largest moons of Uranus",
+  "params": {
+    "max_tokens": 2048,
+    "temperature": 0.0
+  },
+  "variable": {
+    "name": "temperature",
+    "value": 0.0
+  },
+  "repeat": 1,
+  "response": "The 5 largest moons of Uranus, in order from largest to smallest, are:\n\n1.  **Titania**\n2.  **Oberon**\n3.  **Umbriel**\n4.  **Ariel**\n5.  **Miranda**",
+  "reasoning": "**My Approach to Naming Uranus's Largest Moons**\n\nOkay, so the user wants the five largest moons of Uranus. No problem, this is a pretty straightforward request, and here's my process. First, I quickly understand the intent: they need the names. Got it. Now, I leverage my existing knowledge base. I know Uranus has a significant number of moons, and a few are commonly considered the \"big ones.\" The names are usually Shakespearean characters, a helpful mnemonic. Right away, my mind jumps to Titania, Oberon, Umbriel, Ariel, and Miranda.\n\nThe next critical step is to verify the size order. While I'm confident these are the five largest, I *must* confirm their ranking. My internal knowledge is fairly solid, but I double-check. Titania is definitely the biggest. Oberon follows. Then, Umbriel, Ariel, and finally, Miranda. \n\nWith the names and order confirmed, it's time to formulate the response. I'll make it clear and list the moons in descending order of size—even if the user didn't specifically request an order, it’s just good practice and offers more clarity. \n\nFinally, I take a moment for self-correction. Are there any other candidates that might be in the top five? No, the \"big five\" are distinctly larger than the others, so that's not a concern. Are the names spelled correctly? Titania, Oberon, Umbriel, Ariel, Miranda. Yep, all correct. That's it. Concise and accurate.\n",
+  "usage": {
+    "input_tokens": 9,
+    "output_tokens": 56,
+    "thinking_tokens": 375
+  },
+  "latency_ms": 4787,
+  "timestamp": "2026-07-16T17:30:43.737161+00:00",
+  "notes": ""
+}

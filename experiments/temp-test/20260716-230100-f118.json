@@ -1,0 +1,27 @@
+{
+  "run_id": "20260716-230100-f118",
+  "experiment": "temp-test",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "system_prompt": "",
+  "user_prompt": "Name the 5 largest moons of Uranus",
+  "params": {
+    "max_tokens": 2048,
+    "temperature": 1.0
+  },
+  "variable": {
+    "name": "temperature",
+    "value": 1.0
+  },
+  "repeat": 1,
+  "response": "The 5 largest moons of Uranus, in order from largest to smallest, are:\n\n1.  **Titania**\n2.  **Oberon**\n3.  **Umbriel**\n4.  **Ariel**\n5.  **Miranda**",
+  "reasoning": "**My Thought Process for Identifying the Largest Moons of Uranus**\n\nOkay, so the user wants me to name the five largest moons of Uranus. First, I need to make sure I understand the request. It's straightforward: five largest moons orbiting Uranus. Easy enough. Now, I have to access my existing knowledge, or access the information if necessary. I know Uranus has a lot of moons, and the \"big ones\" are usually referred to as the \"major moons\" or the \"classical moons\". The names of the moons of Uranus are known for their Shakespearean and Pope connection. I can immediately bring up in my mind Oberon, Titania, Umbriel, Ariel, and Miranda.\n\nNow I need to check to make sure they are in the correct order, largest to smallest. The question didn't explicitly ask for an order, but it's good practice to provide them clearly. I am thinking Titania is the biggest, and Oberon is second. Umbriel and Ariel are often grouped as mid-sized, but I know Ariel is often slightly larger than Umbriel. *Self correction* but let me double-check this before I finalize this. Miranda is definitely the smallest of the main five.\n\nOkay, let's verify. A quick mental check or search (or even a database search) confirms my initial thought: Titania, Oberon, Umbriel, Ariel, Miranda. Now a quick double check shows me that: Titania, Oberon, Umbriel, Ariel, and Miranda are the five largest, but Umbriel is actually *slightly* larger than Ariel. This is important to correct. My initial intuition was slightly off. It's always good to double-check these things.\n\nFinally, I need to format the answer clearly. Listing them 1 to 5 is a good way to show the order of size, which implicitly answers \"the 5 largest.\" The names are:\n\n*   Titania\n*   Oberon\n*   Umbriel\n*   Ariel\n*   Miranda\n\nThis structured approach ensures accuracy and provides a clear, correct answer.\n",
+  "usage": {
+    "input_tokens": 9,
+    "output_tokens": 56,
+    "thinking_tokens": 557
+  },
+  "latency_ms": 6036,
+  "timestamp": "2026-07-16T17:31:00.415369+00:00",
+  "notes": ""
+}
